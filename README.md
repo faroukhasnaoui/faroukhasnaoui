@@ -6,7 +6,10 @@ I build cloud-native systems end to end: database design, REST APIs, frontends, 
 infrastructure and CI/CD that ship them. Before software I was a mechanical engineer doing
 research on neural networks for aerodynamics, so I like problems where math meets code.
 
+I'm also building a [YouTube channel](https://youtube.com/@farouk.hasnaoui) that explains **math for engineers and software developers**.
+
 <p>
+  <a href="https://youtube.com/@farouk.hasnaoui"><img src="https://img.shields.io/badge/YouTube-Math_for_engineers-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube: math for engineers"></a>
   <a href="https://faroukhasnaoui.tech"><img src="https://img.shields.io/badge/Website-faroukhasnaoui.tech-0E1117?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://linkedin.com/in/faroukhasnaoui"><img src="https://img.shields.io/badge/LinkedIn-Farouk_Hasnaoui-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:contact@faroukhasnaoui.tech"><img src="https://img.shields.io/badge/Email-contact@faroukhasnaoui.tech-D14836?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
@@ -17,11 +20,41 @@ research on neural networks for aerodynamics, so I like problems where math meet
 
 | Project | What it is | Highlights |
 |---|---|---|
-| **[ApplyMind](https://applymind.faroukhasnaoui.tech)** | SaaS job-application tracker: Next.js 15 dashboard, browser extension, REST API on AWS | GPT-4o-mini job match scoring that fails soft, full ERD and sequence design before code, **260+ automated tests** |
-| **[AWS Cloud-Native CI/CD Pipeline](https://github.com/EngenMe/aws-portfolio-1-cicd-ops)** | Infrastructure as code with AWS CDK that builds, tests and deploys containers | Blue/green deployments, canary traffic shifting, zero-downtime releases |
+| **[ApplyMind](https://applymind.faroukhasnaoui.tech)** | SaaS job-application tracker: Next.js 15 dashboard, browser extension, Go API on AWS Lambda | GPT-4o-mini job match scoring that fails soft, full ERD and sequence design before code, **260+ automated tests** · Code: [backend](https://github.com/faroukhasnaoui/applymind-backend), [dashboard](https://github.com/faroukhasnaoui/applymind-dashboard), [extension](https://github.com/faroukhasnaoui/applymind-extension) |
+| **[AWS Cloud-Native CI/CD Pipeline](https://github.com/faroukhasnaoui/aws-portfolio-1-cicd-ops)** | Infrastructure as code with AWS CDK that builds, tests and deploys containers | Blue/green deployments, canary traffic shifting, zero-downtime releases |
 | **E-commerce platform** (Dentalistasyon) | Cloud-native platform on AWS, built and owned end to end | Read replicas and auto-scaling for heavy-read traffic; AI image enhancement on ~10,000 product images |
-| **[Magic UI](https://github.com/magicuidesign/magicui)** (open source) | Fix for a rendering bug in a React UI library with 22k+ stars | TypeScript fix with Jest tests, merged upstream |
+| **[LeetCode, the weird way](https://github.com/faroukhasnaoui/leetcode-the-weird-way)** | Classic problems solved twice: the expected way, then with unexpected math | Two Sum with generating functions and FFT, Perfect Squares with Lagrange's and Legendre's theorems; tested against brute force |
+| **[Manim-Videos](https://github.com/faroukhasnaoui/Manim-Videos)** | The Python pipeline behind my [YouTube videos](https://youtube.com/@farouk.hasnaoui) | One `Makefile` takes an episode from phone recordings to finished video, captions, shorts and thumbnails |
 | **Aerodynamics research** | Neural network predicting aerodynamic forces on drone propellers | Paper accepted at an AIAA conference |
+
+## 🎬 Math for engineers, on YouTube
+
+Every episode is animated in Python with Manim.
+
+**LeetCode, the weird way**: coding problems solved with math you wouldn't expect
+
+| # | Episode | The math behind it |
+|---|---|---|
+| 1 | [Two Sum, solved with polynomials](https://youtu.be/hB8TNHhyqFQ) | Generating functions and FFT |
+| 2 | [The sliding window is secretly a staircase](https://youtu.be/U9tvkhYR8Gs) | Running maximum |
+| 3 | [The answer is never more than 4](https://youtu.be/jfqADgxKNKo) | Lagrange's and Legendre's theorems |
+
+**Engineering Mathematics** (coming soon): the math behind engineering, one idea at a time, starting with
+arithmetic and *why* its rules work
+
+▶️ **[Subscribe on YouTube](https://youtube.com/@farouk.hasnaoui?sub_confirmation=1)**
+
+## 🤝 Open source
+
+Six pull requests merged into five projects:
+
+| Project | What I changed |
+|---|---|
+| **[Woxi](https://github.com/ad-si/Woxi/pull/4196)** · Rust | Made `SquaresR` find divisors by factorization; `SquaresR[2, 10^12]` previously did not finish within 60 s |
+| **[mathua](https://github.com/mathua-com/mathua/pull/486)** · Go | Corrected how a lesson states Legendre's three-square theorem |
+| **[go-gin-clean-starter](https://github.com/Caknoooo/go-gin-clean-starter/pull/84)** · Go | Added access and refresh token authentication, plus [stronger validation and error handling](https://github.com/Caknoooo/go-gin-clean-starter/pull/83) |
+| **[react-icon-cloud](https://github.com/teaguestockwell/react-icon-cloud/pull/17)** · TypeScript | Fixed icons rendering in the wrong colors |
+| **[pyBEMT](https://github.com/kegiljarhus/pyBEMT/pull/3)** · Python | Added a 3D stall-delay correction to a propeller and turbine model |
 
 ## 🛠️ Tech I work with
 
@@ -52,7 +85,7 @@ research on neural networks for aerodynamics, so I like problems where math meet
 ## 🔭 Right now
 
 - Building **ApplyMind** and shipping new features
-- Making short videos on the **math behind engineering and software**, animated in Python with Manim → [YouTube](https://youtube.com/@farouk.hasnaoui)
+- Producing **Engineering Mathematics**, a new series for [my YouTube channel](https://youtube.com/@farouk.hasnaoui)
 
 ## 📫 Reach me
 
