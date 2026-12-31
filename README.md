@@ -11,7 +11,7 @@ Right now I'm at micro1, where I turn real code repositories into engineering pr
 
 ## ApplyMind remembers which CV you sent where
 
-<a href="https://applymind.faroukhasnaoui.tech"><img src="assets/applymind.jpg" width="100%" alt="ApplyMind, showing a list of job applications with the CV sent to each one"></a>
+<a href="https://applymind.faroukhasnaoui.tech"><img src="assets/applymind-dark.jpg" width="100%" alt="ApplyMind, showing a list of job applications with the CV sent to each one"></a>
 
 When you apply to a lot of jobs, you forget which CV went where, and then a recruiter calls. ApplyMind saves every application automatically, and AI scores how well each job matches your profile. Several of my colleagues use it for free, because I designed it to run on pennies.
 
