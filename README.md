@@ -46,12 +46,13 @@ arithmetic and *why* its rules work
 
 ## 🤝 Open source
 
-Six pull requests merged into five projects:
+Seven pull requests merged into six projects:
 
 | Project | What I changed |
 |---|---|
 | **[Woxi](https://github.com/ad-si/Woxi/pull/4196)** · Rust | Made `SquaresR` find divisors by factorization; `SquaresR[2, 10^12]` previously did not finish within 60 s |
 | **[mathua](https://github.com/mathua-com/mathua/pull/486)** · Go | Corrected how a lesson states Legendre's three-square theorem |
+| **[Numen](https://github.com/jiva-studio/numen/pull/5507)** · Go | Added tests for the dates that decide when old chats are deleted, raising that package's mutation score from 80% to 96% |
 | **[go-gin-clean-starter](https://github.com/Caknoooo/go-gin-clean-starter/pull/84)** · Go | Added access and refresh token authentication, plus [stronger validation and error handling](https://github.com/Caknoooo/go-gin-clean-starter/pull/83) |
 | **[react-icon-cloud](https://github.com/teaguestockwell/react-icon-cloud/pull/17)** · TypeScript | Fixed icons rendering in the wrong colors |
 | **[pyBEMT](https://github.com/kegiljarhus/pyBEMT/pull/3)** · Python | Added a 3D stall-delay correction to a propeller and turbine model |
