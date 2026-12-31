@@ -1,94 +1,71 @@
-<h1>Hi, I'm Farouk 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Farouk Hasnaoui. Backend engineer: Node.js, Go, Python, AWS. Beside the name, rotating circles draw the letter pi.">
+</picture>
 
-**Backend-focused full-stack engineer in Dublin** · AWS Certified Solutions Architect – Associate
+I'm a backend engineer and **AWS Certified Solutions Architect** in Dublin, with the **right to work in Ireland**. I like finding out what a business really needs, then building it so it costs as little as possible to run.
 
-I build cloud-native systems end to end: database design, REST APIs, frontends, and the AWS
-infrastructure and CI/CD that ship them. Before software I was a mechanical engineer doing
-research on neural networks for aerodynamics, so I like problems where math meets code.
+Right now I'm at micro1, where I turn real code repositories into engineering problems that train and test frontier AI models.
 
-I'm also building a [YouTube channel](https://youtube.com/@farouk.hasnaoui) that explains **math for engineers and software developers**.
+**[Portfolio](https://www.faroukhasnaoui.tech)** · **[Download my CV](https://www.faroukhasnaoui.tech/cv/Farouk-Hasnaoui-Backend-Engineer-CV.pdf)** · **[LinkedIn](https://linkedin.com/in/faroukhasnaoui)** · **[YouTube](https://youtube.com/@farouk.hasnaoui)** · **[Email](mailto:contact@faroukhasnaoui.tech)**
 
-<p>
-  <a href="https://youtube.com/@farouk.hasnaoui"><img src="https://img.shields.io/badge/YouTube-Math_for_engineers-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube: math for engineers"></a>
-  <a href="https://faroukhasnaoui.tech"><img src="https://img.shields.io/badge/Website-faroukhasnaoui.tech-0E1117?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://linkedin.com/in/faroukhasnaoui"><img src="https://img.shields.io/badge/LinkedIn-Farouk_Hasnaoui-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:contact@faroukhasnaoui.tech"><img src="https://img.shields.io/badge/Email-contact@faroukhasnaoui.tech-D14836?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://www.credly.com/badges/c4c18dfd-2f6a-4b55-87f2-cddd9d5c11ef"><img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Solutions Architect – Associate"></a>
-</p>
+## ApplyMind remembers which CV you sent where
 
-## 🚀 Featured work
+<a href="https://applymind.faroukhasnaoui.tech"><img src="assets/applymind.jpg" width="100%" alt="ApplyMind, showing a list of job applications with the CV sent to each one"></a>
 
-| Project | What it is | Highlights |
-|---|---|---|
-| **[ApplyMind](https://applymind.faroukhasnaoui.tech)** | SaaS job-application tracker: Next.js 15 dashboard, browser extension, Go API on AWS Lambda | GPT-4o-mini job match scoring that fails soft, full ERD and sequence design before code, **260+ automated tests** · Code: [backend](https://github.com/faroukhasnaoui/applymind-backend), [dashboard](https://github.com/faroukhasnaoui/applymind-dashboard), [extension](https://github.com/faroukhasnaoui/applymind-extension) |
-| **[AWS Cloud-Native CI/CD Pipeline](https://github.com/faroukhasnaoui/aws-portfolio-1-cicd-ops)** | Infrastructure as code with AWS CDK that builds, tests and deploys containers | Blue/green deployments, canary traffic shifting, zero-downtime releases |
-| **Dental supplies store** ([Dentalistasyon](https://dentalistasyon.com/en)) | Online store on AWS selling dental supplies to clinics and dentists | Read replicas and auto-scaling for heavy-read traffic; AI image enhancement on ~10,000 product images |
-| **[LeetCode, the weird way](https://github.com/faroukhasnaoui/leetcode-the-weird-way)** | Classic problems solved twice: the expected way, then with unexpected math | Two Sum with generating functions and FFT, Perfect Squares with Lagrange's and Legendre's theorems; tested against brute force |
-| **[Manim-Videos](https://github.com/faroukhasnaoui/Manim-Videos)** | The Python pipeline behind my [YouTube videos](https://youtube.com/@farouk.hasnaoui) | One `Makefile` takes an episode from phone recordings to finished video, captions, shorts and thumbnails |
-| **Aerodynamics research** | Neural network predicting aerodynamic forces on drone propellers | Paper accepted at an AIAA conference |
+When you apply to a lot of jobs, you forget which CV went where, and then a recruiter calls. ApplyMind saves every application automatically, and AI scores how well each job matches your profile. Several of my colleagues use it for free, because I designed it to run on pennies.
 
-## 🎬 Math for engineers, on YouTube
+**[Try the demo](https://applymind.faroukhasnaoui.tech)** · **[Watch the video](https://streamable.com/91mrqc)** · Code: [backend](https://github.com/faroukhasnaoui/applymind-backend), [dashboard](https://github.com/faroukhasnaoui/applymind-dashboard), [extension](https://github.com/faroukhasnaoui/applymind-extension)
 
-Every episode is animated in Python with Manim.
+<sub>Go · AWS Lambda · PostgreSQL · AWS CDK · Next.js · browser extension</sub>
 
-**LeetCode, the weird way**: coding problems solved with math you wouldn't expect
+## More things I've built
 
-| # | Episode | The math behind it |
-|---|---|---|
-| 1 | [Two Sum, solved with polynomials](https://youtu.be/hB8TNHhyqFQ) | Generating functions and FFT |
-| 2 | [The sliding window is secretly a staircase](https://youtu.be/U9tvkhYR8Gs) | Running maximum |
-| 3 | [The answer is never more than 4](https://youtu.be/jfqADgxKNKo) | Lagrange's and Legendre's theorems |
+| Project | Why, and what changed |
+|---|---|
+| **[AWS release pipeline](https://github.com/faroukhasnaoui/aws-portfolio-1-cicd-ops)**<br><sub>AWS CDK · ECS Fargate · CodePipeline</sub> | I used to manage releases by hand. Now new versions go live gradually, and a bad one is rolled back before most users see it. [Watch it happen](https://www.loom.com/share/ae7642c083e247b19e16a83688d6b1e2) |
+| **[Dentalistasyon](https://dentalistasyon.com/en)**<br><sub>NestJS · AWS · Python</sub> | An online store for dental supplies, built to stay fast when many people are browsing. I also automated the clean-up of about 10,000 product photos, which saved the client about €400 and a lot of manual work. |
+| **[Elegant Cutz](https://elegantcutz.ie)**<br><sub>Next.js · TypeScript</sub> | Customers of this barbershop can check prices and book a time without calling. The owner only pays for a small server, the domain and email. |
+| **[Manim-Videos](https://github.com/faroukhasnaoui/Manim-Videos)**<br><sub>Python · Manim · Make</sub> | Editing was taking time away from the math. Now I record my voice, and one command renders and edits the video. |
 
-**Engineering Mathematics** (coming soon): the math behind engineering, one idea at a time, starting with
-arithmetic and *why* its rules work
-
-▶️ **[Subscribe on YouTube](https://youtube.com/@farouk.hasnaoui?sub_confirmation=1)**
-
-## 🤝 Open source
+## Open source
 
 Seven pull requests merged into six projects:
 
-| Project | What I changed |
+| Project | What changed |
 |---|---|
-| **[Woxi](https://github.com/ad-si/Woxi/pull/4196)** · Rust | Made `SquaresR` find divisors by factorization; `SquaresR[2, 10^12]` previously did not finish within 60 s |
-| **[mathua](https://github.com/mathua-com/mathua/pull/486)** · Go | Corrected how a lesson states Legendre's three-square theorem |
-| **[Numen](https://github.com/jiva-studio/numen/pull/5507)** · Go | Added tests for the dates that decide when old chats are deleted, raising that package's mutation score from 80% to 96% |
-| **[go-gin-clean-starter](https://github.com/Caknoooo/go-gin-clean-starter/pull/84)** · Go | Added access and refresh token authentication, plus [stronger validation and error handling](https://github.com/Caknoooo/go-gin-clean-starter/pull/83) |
-| **[react-icon-cloud](https://github.com/teaguestockwell/react-icon-cloud/pull/17)** · TypeScript | Fixed icons rendering in the wrong colors |
-| **[pyBEMT](https://github.com/kegiljarhus/pyBEMT/pull/3)** · Python | Added a 3D stall-delay correction to a propeller and turbine model |
+| **[Woxi](https://github.com/ad-si/Woxi/pull/4196)**<br><sub>Rust</sub> | **From over a minute to 18 ms.** It was checking every number one by one. I used number theory instead. |
+| **[Numen](https://github.com/jiva-studio/numen/pull/5507)**<br><sub>Go</sub> | **Mutation score from 80% to 96%.** I tested the code that decides when old chats are deleted, including leap years, month ends and clock changes. |
+| **[go-gin-clean-starter](https://github.com/Caknoooo/go-gin-clean-starter/pull/84)**<br><sub>Go</sub> | **Safer logins.** I added short-lived access tokens with refresh tokens, plus [stricter validation and error handling](https://github.com/Caknoooo/go-gin-clean-starter/pull/83). |
+| **[react-icon-cloud](https://github.com/teaguestockwell/react-icon-cloud/pull/17)**<br><sub>TypeScript</sub> | **Icons that all came out black.** I hit the bug on a client's website, traced it and fixed it for everyone. |
+| **[mathua](https://github.com/mathua-com/mathua/pull/486)**<br><sub>Go</sub> | **A theorem, stated correctly.** One question didn't state Legendre's three-square theorem precisely. |
+| **[pyBEMT](https://github.com/kegiljarhus/pyBEMT/pull/3)**<br><sub>Python</sub> | **Propellers in 3D airflow.** I was using it for my research and it ignored 3D airflow, so I added a correction. |
 
-## 🛠️ Tech I work with
+## LeetCode, the weird way
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <br>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/AWS_CDK-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS CDK">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API">
-</p>
+On [YouTube](https://youtube.com/@farouk.hasnaoui), I solve coding problems with math you wouldn't expect. The [code is here](https://github.com/faroukhasnaoui/leetcode-the-weird-way), next to the usual answers.
 
-- **Backend:** REST APIs, microservices, auth and role-based access, structured error handling
-- **Cloud:** AWS (ECS, Lambda, EC2, CDK), Docker, Nginx, CI/CD with unit and integration tests
-- **AI:** LLM integration in production workflows, data processing pipelines
+| [![Two Sum, solved with polynomials](assets/video-sum.jpg)](https://youtu.be/hB8TNHhyqFQ) | [![The sliding window is secretly a staircase](assets/video-stairs.jpg)](https://youtu.be/U9tvkhYR8Gs) | [![The answer is never more than 4](assets/video-squares.jpg)](https://youtu.be/jfqADgxKNKo) |
+|:---:|:---:|:---:|
+| Two Sum, solved with polynomials | The sliding window is secretly a staircase | The answer is never more than 4 |
 
-## 🔭 Right now
+## Before software
 
-- Building **ApplyMind** and shipping new features
-- Producing **Engineering Mathematics**, a new series for [my YouTube channel](https://youtube.com/@farouk.hasnaoui)
+I have a master's degree in mechanical engineering, taught math and physics, and wrote two research papers as first author:
 
-## 📫 Reach me
+- **[Predicting thrust and power in drone propellers with a neural network](https://www.researchgate.net/publication/413872834_A_Neural_Network-Based_Approach_for_Predicting_Thrust_and_Power_Coefficients_in_Drone_Propeller_Performances).** Accepted at AIAA SciTech 2024, then withdrawn because a visa delay kept me from attending.
+- **[Aerodynamic analysis of a small-scale drone propeller](https://www.researchgate.net/publication/378825910_Aerodynamic_analysis_of_a_small-scale_drone_propeller_using_the_blade_element_momentum_method).** Published in the Algerian Journal of Engineering and Technology, 2023.
 
-Open to software engineering roles in Dublin. The fastest way to reach me is
-[contact@faroukhasnaoui.tech](mailto:contact@faroukhasnaoui.tech) or [LinkedIn](https://linkedin.com/in/faroukhasnaoui).
+## What I work with
+
+- **Languages:** TypeScript, JavaScript, Go, Python, SQL
+- **Backend:** Node.js, NestJS, Express, FastAPI, Go (chi), REST APIs, OAuth, JWT
+- **Cloud and DevOps:** AWS ([certified](https://www.credly.com/badges/c4c18dfd-2f6a-4b55-87f2-cddd9d5c11ef)), CDK, Docker, GitHub Actions, Nginx, Linux
+- **Data:** PostgreSQL, MongoDB
+- **Frontend:** React, Next.js
+
+## Hiring a backend or cloud engineer?
+
+I'm looking for a team in Ireland, on-site or hybrid, and I'm open to remote worldwide. Write to me at **[contact@faroukhasnaoui.tech](mailto:contact@faroukhasnaoui.tech)**.
+
+Need something built or fixed instead? [See my freelance work](https://www.faroukhasnaoui.tech/freelance).
